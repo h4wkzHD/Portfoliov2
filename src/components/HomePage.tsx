@@ -72,9 +72,11 @@ function Hero({ t }: { t: Dict["hero"] }) {
           <a href="#contact" className="btn-grad h-[54px] justify-center px-6">
             {t.cta} <Arrow />
           </a>
-          <a href={site.cv} download className="btn-line h-[54px] justify-center px-6">
-            {t.cv} {DownloadIcon()}
-          </a>
+          {site.cv && (
+            <a href={site.cv} download className="btn-line h-[54px] justify-center px-6">
+              {t.cv} {DownloadIcon()}
+            </a>
+          )}
         </div>
       </div>
       {/* Anneau de particules : se rassemble en bouclier, puis se tord et se disperse au défilement */}
@@ -286,11 +288,13 @@ function Contact({ t }: { t: Dict["contact"] }) {
             })}
           </ul>
         </Reveal>
-        <div className="mt-12 flex justify-center">
-          <a href={site.cv} download className="btn-grad h-[54px] px-6">
-            {t.cv} {DownloadIcon()}
-          </a>
-        </div>
+        {site.cv && (
+          <div className="mt-12 flex justify-center">
+            <a href={site.cv} download className="btn-grad h-[54px] px-6">
+              {t.cv} {DownloadIcon()}
+            </a>
+          </div>
+        )}
       </div>
     </section>
   );

@@ -6,7 +6,7 @@ avec la palette historique du portfolio (#0d1117, #161b22, accent #58a6ff).
 - **Stack** : Next.js 16 (App Router, Cache Components, Turbopack), React 19, Tailwind CSS 4, TypeScript.
   Aucune librairie d'animation : CSS + canvas maison (anneau de particules qui se rassemble en bouclier,
   fond à halos qui suit le défilement, titres glissants, apparitions au scroll).
-- **Langues** : français à la racine (`/`), anglais sous `/en`.
+- **Langues** : anglais à la racine (`/`), français sous `/fr`.
 - **Déploiement** : Vercel (Analytics et Speed Insights inclus), en-têtes de sécurité et CSP stricts dans `next.config.ts`.
 
 ## Modifier le contenu
@@ -17,7 +17,7 @@ avec la palette historique du portfolio (#0d1117, #161b22, accent #58a6ff).
 | Liens, e-mail, projets (tags, images, liens), outils par domaine | `src/lib/site.ts` |
 | Photo | `public/images/dylan.jpg` |
 | Images des projets | `public/images/` |
-| CV | `public/cv/dylan-hacquard-cv.pdf` |
+| CV | déposer `public/cv/dylan-hacquard-cv.pdf`, puis renseigner `cv` dans `src/lib/site.ts` (boutons masqués tant que `cv` vaut `null`) |
 | Couleurs | `src/app/globals.css` (bloc `@theme`) |
 
 ## Développement

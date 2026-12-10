@@ -22,11 +22,11 @@ export function metadataFor(lang: Lang): Metadata {
     description: t.description,
     authors: [{ name: site.name }],
     creator: site.name,
-    alternates: { canonical: lang === "fr" ? "/" : "/en", languages: { fr: "/", en: "/en", "x-default": "/" } },
+    alternates: { canonical: lang === "en" ? "/" : "/fr", languages: { en: "/", fr: "/fr", "x-default": "/" } },
     openGraph: {
       title: t.title,
       description: t.description,
-      url: lang === "fr" ? "/" : "/en",
+      url: lang === "en" ? "/" : "/fr",
       siteName: site.name,
       locale: lang === "fr" ? "fr_FR" : "en_GB",
       alternateLocale: lang === "fr" ? "en_GB" : "fr_FR",
@@ -36,7 +36,7 @@ export function metadataFor(lang: Lang): Metadata {
   };
 }
 
-/** Squelette HTML commun aux deux mises en page racines (français et anglais). */
+/** Squelette HTML commun aux deux mises en page racines (anglais et français). */
 export function Shell({ lang, children }: { lang: Lang; children: ReactNode }) {
   return (
     <html lang={lang} className={`${host.variable} antialiased`}>

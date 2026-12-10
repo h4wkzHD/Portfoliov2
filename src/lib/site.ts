@@ -4,8 +4,11 @@ export const site = {
   url: "https://hawkzhd.ovh",
   email: "dylanhacquard@gmail.com",
   photo: "/images/dylan.jpg",
-  /** CV téléchargeable : déposer le PDF à cet emplacement dans public/. */
-  cv: "/cv/dylan-hacquard-cv.pdf",
+  /**
+   * CV téléchargeable : déposer le PDF dans public/cv/dylan-hacquard-cv.pdf puis remplacer null
+   * par "/cv/dylan-hacquard-cv.pdf". Tant que la valeur est null, les boutons CV sont masqués.
+   */
+  cv: null as string | null,
   links: {
     linkedin: "https://www.linkedin.com/in/dylan-hacquard/",
     github: "https://github.com/h4wkzHD",
@@ -13,10 +16,10 @@ export const site = {
   },
 };
 
-/** Liens internes dans la bonne langue : le français est à la racine, l'anglais sous /en. */
+/** Liens internes dans la bonne langue : l'anglais est à la racine, le français sous /fr. */
 export function href(lang: "fr" | "en", path: string) {
-  if (lang === "fr") return path;
-  return path === "/" ? "/en" : `/en${path}`;
+  if (lang === "en") return path;
+  return path === "/" ? "/fr" : `/fr${path}`;
 }
 
 /**

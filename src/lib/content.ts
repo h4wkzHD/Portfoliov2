@@ -9,7 +9,7 @@ const fr = {
     description:
       "Portfolio de Dylan Hacquard : cybersécurité et cloud computing. En Mastère Cybersécurité & Cloud Computing à l'IPSSI, en alternance au Crédit Agricole Provence Côte d'Azur.",
   },
-  home: "/",
+  home: "/fr",
   skip: "Aller au contenu",
   nav: {
     cta: "Me contacter",
@@ -141,7 +141,7 @@ const en: Dict = {
     description:
       "Portfolio of Dylan Hacquard: cybersecurity and cloud computing. Studying for a Master's in Cybersecurity & Cloud Computing at IPSSI as a work-study student at Crédit Agricole Provence Côte d'Azur.",
   },
-  home: "/en",
+  home: "/",
   skip: "Skip to content",
   nav: {
     cta: "Contact me",
