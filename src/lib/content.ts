@@ -5,9 +5,9 @@ export type Lang = "fr" | "en";
 
 const fr = {
   meta: {
-    title: "Dylan Hacquard | Administrateur réseaux & systèmes, cybersécurité",
+    title: "Dylan Hacquard | Cybersécurité & Cloud Computing",
     description:
-      "Portfolio de Dylan Hacquard : administrateur réseaux & systèmes passionné de cybersécurité, en Mastère Cybersécurité & Cloud Computing à l'IPSSI, en alternance au Crédit Agricole Provence Côte d'Azur.",
+      "Portfolio de Dylan Hacquard : cybersécurité et cloud computing. En Mastère Cybersécurité & Cloud Computing à l'IPSSI, en alternance au Crédit Agricole Provence Côte d'Azur.",
   },
   home: "/",
   skip: "Aller au contenu",
@@ -26,7 +26,7 @@ const fr = {
   },
   hero: {
     eyebrow: "Dylan Hacquard",
-    title: ["Administrateur réseaux", "& systèmes, cap sur la ", "cybersécurité."],
+    title: ["Sécuriser les infrastructures,", "", "du réseau au cloud."],
     text: "Après un Bachelor Cybersécurité & Cloud Computing à l'IPSSI, je poursuis en Mastère dans la même spécialité, en alternance au Crédit Agricole Provence Côte d'Azur.",
     cta: "Me contacter",
     cv: "Télécharger mon CV",
@@ -137,9 +137,9 @@ export type Dict = typeof fr;
 
 const en: Dict = {
   meta: {
-    title: "Dylan Hacquard | Network & systems administrator, cybersecurity",
+    title: "Dylan Hacquard | Cybersecurity & Cloud Computing",
     description:
-      "Portfolio of Dylan Hacquard: network & systems administrator with a passion for cybersecurity, studying for a Master's in Cybersecurity & Cloud Computing at IPSSI as a work-study student at Crédit Agricole Provence Côte d'Azur.",
+      "Portfolio of Dylan Hacquard: cybersecurity and cloud computing. Studying for a Master's in Cybersecurity & Cloud Computing at IPSSI as a work-study student at Crédit Agricole Provence Côte d'Azur.",
   },
   home: "/en",
   skip: "Skip to content",
@@ -158,7 +158,7 @@ const en: Dict = {
   },
   hero: {
     eyebrow: "Dylan Hacquard",
-    title: ["Network & systems", "administrator, heading for ", "cybersecurity."],
+    title: ["Securing infrastructure,", "", "from network to cloud."],
     text: "After a Bachelor's in Cybersecurity & Cloud Computing at IPSSI, I am now doing a Master's in the same field, as a work-study student at Crédit Agricole Provence Côte d'Azur.",
     cta: "Contact me",
     cv: "Download my resume",
